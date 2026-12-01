@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 130" width="160" height="130">
+  <ellipse cx="80" cy="112" rx="58" ry="8" fill="#15803d" opacity="0.14"/>
+  <!-- Happy Thali -->
+  <circle cx="80" cy="64" r="46" fill="#fff8f0" stroke="#15803d" stroke-width="3"/>
+  <circle cx="80" cy="64" r="39" fill="#fef3c7" stroke="#eab308" stroke-width="1.5"/>
+  <!-- Katoris -->
+  <circle cx="62" cy="48" r="10" fill="#f97316" stroke="#9a3412" stroke-width="2"/>
+  <circle cx="84" cy="43" r="9" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+  <circle cx="101" cy="54" r="9" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+  <!-- Roti + Happy Smile -->
+  <ellipse cx="76" cy="77" rx="18" ry="12" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="70" cy="75" r="2" fill="#2b160a"/>
+  <circle cx="82" cy="75" r="2" fill="#2b160a"/>
+  <path d="M71 81c3 3 7 3 10 0" stroke="#d9480f" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

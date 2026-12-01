@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+  <ellipse cx="110" cy="134" rx="84" ry="10" fill="#d9480f" opacity="0.14"/>
+  <!-- Thali Plate -->
+  <circle cx="96" cy="76" r="54" fill="#fff8f0" stroke="#d9480f" stroke-width="3.5"/>
+  <circle cx="96" cy="76" r="46" fill="#fdebd8" stroke="#f59e0b" stroke-width="1.5"/>
+  <!-- Katoris -->
+  <circle cx="73" cy="53" r="12" fill="#e8590c" stroke="#7c2d12" stroke-width="2"/>
+  <circle cx="100" cy="46" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+  <circle cx="122" cy="60" r="11" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+  <!-- Rice + Roti -->
+  <ellipse cx="82" cy="89" rx="20" ry="14" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="114" cy="92" rx="16" ry="11" fill="#fcd34d" stroke="#92400e" stroke-width="2"/>
+  <!-- Mini Tiffin beside Thali -->
+  <path d="M160 66V50c0-4 4-7 18-7s18 3 18 7v16" fill="none" stroke="#9a3412" stroke-width="3"/>
+  <rect x="160" y="58" width="36" height="18" rx="5" fill="#fff8f0" stroke="#9a3412" stroke-width="2"/>
+  <rect x="160" y="76" width="36" height="18" rx="5" fill="#fdebd8" stroke="#9a3412" stroke-width="2"/>
+  <rect x="160" y="94" width="36" height="18" rx="5" fill="#fbbf24" stroke="#9a3412" stroke-width="2"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="masalaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8590c"/>
+      <stop offset="100%" stop-color="#b83707"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="url(#masalaBg)"/>
+  <circle cx="96" cy="96" r="74" fill="#fff8f0" fill-opacity="0.12"/>
+  <!-- Chef Hat -->
+  <path d="M52 88c-10 0-17-7.5-17-17 0-9 6.8-16.2 15.5-16.8C54.2 41.2 66.5 32 80.5 32c6.5 0 12.6 2 17.5 5.6 4.9-3.6 11-5.6 17.5-5.6 14 0 26.3 9.2 30 22.2 8.7.6 15.5 7.8 15.5 16.8 0 9.5-7 17-17 17H52z" fill="#fff8f0"/>
+  <rect x="54" y="92" width="84" height="18" rx="6" fill="#fdebd8"/>
+  <!-- Spoon -->
+  <ellipse cx="64" cy="134" rx="16" ry="11" fill="#fff8f0"/>
+  <rect x="77" y="130" width="66" height="8" rx="4" fill="#fff8f0"/>
+  <text x="96" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#fff8f0" letter-spacing="1">KITCHEN HISAAB</text>
+</svg>
